@@ -22,4 +22,3 @@
 <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/footer-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/footer-light.svg"><img width="100%" alt="footer" src="profile/cards/footer-dark.svg"></picture>
 
 </div>
-
