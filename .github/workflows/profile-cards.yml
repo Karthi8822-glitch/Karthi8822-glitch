@@ -33,6 +33,10 @@ jobs:
           npx playwright install --with-deps chromium
           node profile/screenshots.mjs
         continue-on-error: true
+      - name: Prepare technology logos
+        run: |
+          npm install --no-save --package-lock=false simple-icons@11.15.0
+          node profile/icons.mjs
       - name: Render and validate
         run: |
           node profile/render.mjs
