@@ -24,7 +24,11 @@
     "Pandas",
     "PySpark",
     "Airflow",
-    "Snowflake"
+    "Snowflake",
+    "PostgreSQL",
+    "MySQL",
+    "AWS",
+    "Azure"
   ],
   "projects": [
     [
