@@ -1,0 +1,61 @@
+{
+  "name": "KARTHIKEYAN",
+  "username": "Karthi8822-glitch",
+  "role": "Aspiring Data Engineer",
+  "location": "Coimbatore, India",
+  "about": [
+    "Building data engineering projects",
+    "Learning Python, SQL and data pipelines",
+    "Exploring ETL, ELT and data warehousing",
+    "Developed Chennai Metro Info and QueryTrail",
+    "B.E. ECE | SNS College of Technology"
+  ],
+  "stack": [
+    "Python",
+    "SQL",
+    "C",
+    "Supabase",
+    "Git",
+    "GitHub",
+    "Vercel",
+    "Databricks"
+  ],
+  "learning": [
+    "Pandas",
+    "PySpark",
+    "Airflow",
+    "Snowflake"
+  ],
+  "projects": [
+    [
+      "Chennai Metro Info",
+      "Transit data analytics",
+      "https://chennai-metro-info.vercel.app/"
+    ],
+    [
+      "QueryTrail",
+      "SQL and data exploration",
+      "https://querytrail-murex.vercel.app/"
+    ],
+    [
+      "NEXUS",
+      "Assistive IoT project",
+      "https://smart-blind-stick-nexus08.vercel.app/"
+    ],
+    [
+      "Brew & Bean",
+      "Responsive cafe website",
+      "https://brew-and-bean-seven.vercel.app/"
+    ]
+  ],
+  "links": [
+    [
+      "GitHub",
+      "https://github.com/Karthi8822-glitch"
+    ],
+    [
+      "Portfolio",
+      "https://karthikeyan-portfolio-dev.vercel.app/"
+    ]
+  ]
+}
