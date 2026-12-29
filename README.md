@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=28&duration=3500&pause=1500&color=F1F5F9&center=true&vCenter=true&width=850&height=100&lines=KARTHIKEYAN+R" alt="KARTHIKEYAN R" />
+<img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=52&duration=3500&pause=1500&color=F1F5F9&center=true&vCenter=true&width=850&height=130&lines=KARTHIKEYAN+R" alt="KARTHIKEYAN R" />
 
 ### ASPIRING DATA ENGINEER
 
