@@ -8,6 +8,8 @@
 
 [![Portfolio](https://img.shields.io/badge/PORTFOLIO-38BDF8?style=for-the-badge&logo=vercel&logoColor=black)](https://karthikeyan-portfolio-dev.vercel.app/)
 [![GitHub](https://img.shields.io/badge/GITHUB-38BDF8?style=for-the-badge&logo=github&logoColor=black)](https://github.com/Karthi8822-glitch)
+[![LinkedIn](https://img.shields.io/badge/LINKEDIN-38BDF8?style=for-the-badge&logo=linkedin&logoColor=black)](https://www.linkedin.com/in/rkarthikeyanramesh/)
+[![Resume](https://img.shields.io/badge/DOWNLOAD_RESUME-38BDF8?style=for-the-badge&logo=adobeacrobatreader&logoColor=black)](./resume.pdf)
 
 **Data Engineering • Database Systems • Analytics • Technology**
 
